@@ -1,0 +1,86 @@
+# =========================
+# Visual Studio / .NET
+# =========================
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.pdb
+*.log
+
+# Build
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+bld/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# =========================
+# IDE específicos
+# =========================
+.idea/
+.vscode/
+*.swp
+*~
+
+# =========================
+# Archivos de usuario
+# =========================
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# =========================
+# Archivos generados por la app
+# =========================
+OmnivmsCaptures/
+OmnivmsVideos/
+LOG/
+logs/
+*.log
+
+# =========================
+# Configuración sensible
+# =========================
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+*.pfx
+*.key
+
+# =========================
+# SDK propietarios (Hikvision)
+# =========================
+# NO subir DLLs del SDK - documentar instalación manual
+libs/HCNetSDK/
+HCNetSDKCom/
+
+# =========================
+# Windows
+# =========================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride

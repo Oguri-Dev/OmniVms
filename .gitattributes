@@ -1,0 +1,25 @@
+# Normalización de fin de línea
+* text=auto
+
+# Archivos de código fuente
+*.cs text diff=csharp
+*.csproj text
+*.sln text eol=crlf
+*.resx text
+*.config text
+*.json text
+*.xml text
+*.md text
+
+# Archivos binarios
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.exe binary
+*.dll binary
+*.pdb binary
+*.zip binary
+*.7z binary
+*.rar binary

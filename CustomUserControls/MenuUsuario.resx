@@ -1,0 +1,110 @@
+﻿<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="guna2TileButton1.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAL
+        DgAACw4BQL7hQQAAA9lJREFUeF7t3UtqFFEYxfEook6cuIdMfGzCkYIvcAtOVJw6cg2i+MTsQ5zoJtQN
+        uAAHKoigxnPT/8YHqVT1qVvdtzvnBx8knVunLt+X7upEqWxFRERERERERERERET8b3d397zqkeq96qvq
+        sCs9KL14qDpHm+pT+AnVM9VPVeyv9Oap6jhtq0OBpflvVTHMG1W9ISjs+V5sLOIJ7RtHQeU1Py87i/uh
+        OksbfQopF9zwPKCNPoV8mGWF4R1t9CnkyywrDJ9po4+gMNFGHzlhoo0+csJEG33khIk2+sgJE230kRMm
+        2ugjJ0y00UdOmGijj5ww0UYfOWGijT5ywkQbfeSEiTb6yAkTbfSREyba6CMnTLTRR06YaKOPnDDRRh85
+        YaKNPnLCRBt95ISJNvrIac1H1Q3VKbZp0fHHVGdUL1WT4FQ+clpSmn+a7VWjzFuqX+UENRHvI6clN9ha
+        dcquPgSifeS0ZNTLTh/lVx0CsT5ymsG2JqXT3FRV+f+wRPrIaQbbmpxOVWUIxPnIaQbbWgqdbvQQiPKR
+        0wy2tTQ65aghEOMjpxlsqxPL+nxXXeOQXlprD4EIHznNYFudWDbEUobA4T5ymsG2OrFsqMmHwKE+cprB
+        tjqxbBGTDoHDfOQ0g211YtmiJhsCh/jIaQbb6sQyxyRDYLmPnGawrU4sc1UfAkt95DSDbXVi2RhVh8Ay
+        HznNYFudWDZWtSGwxEdOM9hWJy0pzauh5FwhtpfW7vtbVL7sI6cZbKuTllxUfdtbPN7oZwJf8pHTkmNs
+        rZPWXFY18UzgYR85LRl0/wWta2IIPOQrIY3ZYWu9tHblQ+BTXzlzg+6wvV5au9Ih8KFv77TtKU/vu2yx
+        l9au7MI82uycTTocQ5idr1mbP4TZuZq26iFcJ3oas/M0b3OHoPB1uWHTZg5Bwet0y7IyhNtsvZfW1n6L
+        epXoehRa7gi7TjbrmaDAc6pyC8Z1slnPBAWW2/Gum80ZgsKOq8rteNfNKofwiNg6FFiG8ESVl6N+5VbP
+        R4isS8FnVQ9U71Tr9BZ1WUOYrvmHiZroDKGz+Xp8mw9jKDVtkbeoO6qjHPoPPX5PVYa5vN+ibgo1bcgQ
+        +po/lyE41LSDhjC0+XMZgkNN228IizZ/LkNwqGl/X5hfqLouuPf3Vhys5FzgkBhKTStDeKwa0/y58X9f
+        IP5QQxdpfvGJQ2MsNXPR5hePOTzGUCMPuuB2ea06SUS41MRt1fzCPNQr1QkiYiw185Jq6E/M+c6fgpo6
+        ZAhp/pTU3IOGkOYvg5q83xDS/GVSsy+oyr+XfFKVH9o6LrhbW78B/egOn1TzUaQAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="guna2TileButton2.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAL
+        DgAACw4BQL7hQQAABD5JREFUeF7tmseLFEEUh1dhDWuENYERRTHhwRxOetCDGUFEEBSMiOFk9iKeVQT9
+        C8yKelG8ehJBMCfEHBEDmBVl/X7j20WG7pqe7uqe0e0PvsPOVr33eqa7qrqra3JycnJycnJysqahoaEt
+        dsGu2Mk+/j/hAIfjWjyKV/ArFvMFb+AhXI9DrPu/CQfQHbfgbYzLXdyMPSxs9UOxOvC9qF/UFzpjFLOL
+        pak+KK4lrsb3mBavcYGlrB4oSgPZOVWYEaexOs4GChmGT1RVxmh86GdlVAYKGIdvVU2FeI4jrJxsIbF+
+        +XIO/gNqiluGY1CXTS1qPdAL9WVqqjyGnzAq73CglZUNJFTxUU/7F7gS66x7SWjb0fo8xCjcxA7WPV1I
+        pNE+yoD3DbdjO+taNvRtg1sxaOFUzElsYV3TgySa6krxEidYl8QQS5fMYwUuwRLrkg4k0CKn1Dx/HXtb
+        F28QU7lLrSp1ubW3Lv4huFZjLvTLez/4RojdEx8okYOd1twvBNYv4Fre6jr1dtqHQY7R+EMJQ1CN/hdJ
+        BNWNjYvt1tQLxBuAmjJH2UdN8FmpWjZaU38Q9M6f2IHo2os92hdDrOn4WYHhFy60fxXgb80Ormn4ljX1
+        AwF1P+9ipTVNDLFmoKbQvzlv/26CzxbhJYc9rWlyCLYGw9AKL/IixwVxZuF3BS3ioDWpDBSgJzlhHLJm
+        iSDObAw6eJ3qqc0skaCAq4VSgllmzWJDjLkYNLI/wv7WrHJQhGv6G2PNYkH/eRg2rV1A3RzFdT9OtFTx
+        IIDu1lzEnnPpOw1dc7oPNItMsZTlQ+duhTDhtLKmZUPfi39CpM4JS1k+dG72X0Cal8BUTPsS+ImTLWU8
+        CNC4KgtirDWLBf3THAT34XhLFR+CNPtp8EihnGAOW7NEEGcOhi2E+lizykABzX4prCfALpZa08QQayZW
+        182QIOAtDOMe1lrTxBAryu3wU/0zhJvW1B8E1S6tC68PIYjXH5fiSPuoCT7bhi42WFN/EFQLItd0qNM2
+        2bo7AuTQE2LX2kE11ltzvxB4TyFFOK8wtRGb2NpBKrVZssOa+4fgOgu0FeVCj8W9fwnE7IGux3JCe4Xe
+        Hs0FQoJVhVRudCZMsi6JIdZYjLIVt9i6pAdJtDV2tpDOjcYEDZxJbpZ0H6LtteJpMYgTmP7WmCCR3u6K
+        slUl7uNyjHxq0rYzagsuag5dduntCAVBwqH4Rtkj8hH1bHEFaitc40krrMPeOB7X4XF0zTbFaIt+gJWV
+        LSTWtVnOl+CbZzjcyqkMFDAEddeWNZoR+loZlYVC6vGMqsqIU1hdr8xRUAvUWx1pvjOk6XW+paxOKFCv
+        z+zCcgayUijWbkxniZsGFKsvYhPq/d+46IWIDdjVwv6bcACDUfP6YbyMQWeHpslreAD1AGaQdf8/4QBb
+        Y+Pr8tkuYnJycnJycnJyampqfgMq2FnX0fANRwAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <metadata name="guna2Elipse1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+</root>
